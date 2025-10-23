@@ -1,0 +1,35 @@
+# Configurações pessoais
+config.env
+.env
+.env.local
+
+# Credenciais e tokens
+src/auth/credentials.json
+src/auth/token.json
+
+# Cache de autenticação WhatsApp
+auth/
+
+# Arquivos de comprovantes
+financas/
+
+# Node modules
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Build
+dist/
+build/
